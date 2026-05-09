@@ -1,0 +1,15 @@
+D:/DKR/alb100.v {1 {vlog -work work -nocovercells D:/DKR/alb100.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ALB100_tb
+
+Top level modules:
+	ALB100_tb
+
+} {} {}} D:/DKR/testbanch.v {1 {vlog -work work -nocovercells D:/DKR/testbanch.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ALB100
+
+Top level modules:
+	ALB100
+
+} {} {}}
